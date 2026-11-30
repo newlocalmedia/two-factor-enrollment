@@ -271,7 +271,7 @@ whole network would mean switching to every site on every page load. The
 
 ## Compatibility with Require Email 2FA
 
-[Require Email 2FA](https://github.com/dknauss/Require-Email-2FA) solves the same
+[Require Email 2FA](https://github.com/newlocalmedia/Require-Email-2FA) solves the same
 problem a different way, and the two do **not** compose — running both gives you
 Require Email 2FA's behavior and none of this plugin's.
 
