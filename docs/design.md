@@ -49,7 +49,7 @@ The upstream work is decomposed across several open issues:
 
 Existing implementations that inform this design:
 
-- **[Require-Email-2FA](https://github.com/dknauss/Require-Email-2FA)** — enables the
+- **[Require-Email-2FA](https://github.com/newlocalmedia/Require-Email-2FA)** — enables the
   Email provider for every user so Two Factor's login challenge applies to all accounts.
   Targets by *exclusion* (everyone, minus excluded roles). No admin UI. This spec
   deliberately reuses its core insight.

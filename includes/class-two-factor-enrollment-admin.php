@@ -160,7 +160,7 @@ class Two_Factor_Enrollment_Admin {
 				printf(
 					/* translators: 1: opening link tag to the plugin's README, Usage section, 2: closing link tag. */
 					esc_html__( 'See the %1$sUsage%2$s section of the plugin\'s README for how to write one.', 'two-factor-enrollment' ),
-					'<a href="' . esc_url( 'https://github.com/dknauss/two-factor-enrollment#usage' ) . '">', // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Building a translatable string's markup wrapper; the href is escaped with esc_url() above and this is not a raw echo of any request or user data.
+					'<a href="' . esc_url( 'https://github.com/newlocalmedia/two-factor-enrollment#usage' ) . '">', // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Building a translatable string's markup wrapper; the href is escaped with esc_url() above and this is not a raw echo of any request or user data.
 					'</a>' // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Static closing tag, no data.
 				);
 				?>
