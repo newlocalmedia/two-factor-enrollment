@@ -13,5 +13,9 @@
 	},
 	"devDependencies": {
 		"@wordpress/env": "^12.1.0"
+	},
+	"overrides": {
+		"express": "4.22.3",
+		"rimraf": "^6.1.2"
 	}
 }
