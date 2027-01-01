@@ -253,7 +253,7 @@ world this plugin has already edited.
 
 ## Requirements
 
-WordPress 6.5+, PHP 7.2+, and the Two Factor plugin.
+WordPress 6.5+, PHP 7.4+, and the Two Factor plugin.
 
 ## Limitation
 
@@ -271,7 +271,7 @@ whole network would mean switching to every site on every page load. The
 
 ## Compatibility with Require Email 2FA
 
-[Require Email 2FA](https://github.com/dknauss/Require-Email-2FA) solves the same
+[Require Email 2FA](https://github.com/newlocalmedia/Require-Email-2FA) solves the same
 problem a different way, and the two do **not** compose — running both gives you
 Require Email 2FA's behavior and none of this plugin's.
 

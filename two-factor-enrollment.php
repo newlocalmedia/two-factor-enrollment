@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Two-Factor Enrollment
- * Plugin URI:        https://github.com/dknauss/two-factor-enrollment
+ * Plugin URI:        https://github.com/newlocalmedia/two-factor-enrollment
  * Description:       Enrolls policy-covered users in two-factor authentication during login, before an auth cookie is issued.
  * Author:            Dan Knauss
  * Version:           0.1.0
@@ -9,7 +9,7 @@
  * License URI:       https://spdx.org/licenses/GPL-2.0-or-later.html
  * Text Domain:       two-factor-enrollment
  * Requires at least: 6.5
- * Requires PHP:      7.2
+ * Requires PHP:      7.4
  * Requires Plugins:  two-factor
  *
  * @package Two_Factor_Enrollment

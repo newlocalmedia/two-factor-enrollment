@@ -12,6 +12,10 @@
 		"verify:dist:activation": "bin/verify-dist-activation.sh"
 	},
 	"devDependencies": {
-		"@wordpress/env": "^10.0.0"
+		"@wordpress/env": "^12.1.0"
+	},
+	"overrides": {
+		"express": "4.22.3",
+		"rimraf": "^6.1.2"
 	}
 }

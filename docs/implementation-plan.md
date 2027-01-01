@@ -77,7 +77,7 @@ git init
 
 ```json
 {
-	"name": "dknauss/two-factor-enrollment",
+	"name": "newlocalmedia/two-factor-enrollment",
 	"type": "wordpress-plugin",
 	"description": "Two-factor enrollment onboarding flow for the Two Factor plugin.",
 	"license": "GPL-2.0-or-later",
@@ -223,7 +223,7 @@ Note the `Requires Plugins` header and the hard guard: the plugin must never fat
 <?php
 /**
  * Plugin Name:       Two-Factor Enrollment
- * Plugin URI:        https://github.com/dknauss/two-factor-enrollment
+ * Plugin URI:        https://github.com/newlocalmedia/two-factor-enrollment
  * Description:       Enrolls policy-covered users in two-factor authentication during login, before an auth cookie is issued.
  * Author:            Dan Knauss
  * Version:           0.1.0
@@ -2067,7 +2067,7 @@ method chooser — cannot steer enrollment toward a factor that avoids the mailb
 It owns **no enforcement policy**. It has no settings screen and no role
 targeting. Both contract filters default to `false`, so installing it alone
 changes nothing. Something else decides who must enroll — for example
-[Require-Email-2FA](https://github.com/dknauss/Require-Email-2FA), or a few lines
+[Require-Email-2FA](https://github.com/newlocalmedia/Require-Email-2FA), or a few lines
 in a theme or mu-plugin.
 
 ## Usage
