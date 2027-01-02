@@ -5,9 +5,9 @@
 # web sandbox has no Docker daemon, so the wp-env wrappers such as `npm test`
 # cannot run there):
 #
-# - Composer packages come from git sources. The sandbox proxy blocks GitHub
-#   zipball downloads for repositories outside the session, but allows git
-#   clones.
+# - Composer packages come from release zips, which take seconds. If the sandbox
+#   proxy blocks GitHub zipball downloads, the hook falls back to git sources.
+#   Those are full-history clones: about 6 GB in vendor/ and several minutes.
 # - The Two Factor plugin must sit next to this one, where tests/bootstrap.php
 #   looks for it. If no checkout is there, the hook clones WordPress/two-factor,
 #   the same source .wp-env.json uses.
@@ -36,7 +36,10 @@ if [ -n "${CLAUDE_ENV_FILE:-}" ]; then
 	} >> "$CLAUDE_ENV_FILE"
 fi
 
-composer install --prefer-source --no-progress
+if ! composer install --prefer-dist --no-progress; then
+	echo "session-start: installing from release zips failed; retrying from git sources." >&2
+	composer install --prefer-source --no-progress
+fi
 
 # Two Factor, as a sibling directory (tests/bootstrap.php: ../two-factor).
 TWO_FACTOR_DIR="$(dirname "$CLAUDE_PROJECT_DIR")/two-factor"
